@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 460" role="img" aria-label="Osaka work map illustration">
+  <rect width="640" height="460" fill="#f8fbf6"/>
+  <path d="M0 340c90-26 178-32 268-18 98 15 178 2 262-33 39-16 75-22 110-20v191H0z" fill="#dfeee6"/>
+  <path d="M62 302h92v98H62zM187 248h70v152h-70zM292 188h96v212h-96zM424 226h82v174h-82z" fill="#ffffff" stroke="#bfd0c7" stroke-width="4"/>
+  <path d="M318 206h44v194h-44z" fill="#eaf4ef"/>
+  <path d="M84 324h18M84 350h18M84 376h18M207 274h18M207 302h18M207 330h18M314 226h18M348 226h18M314 258h18M348 258h18M314 290h18M348 290h18M444 252h18M444 282h18M444 312h18" stroke="#0f8b8d" stroke-width="8" stroke-linecap="round"/>
+  <circle cx="516" cy="122" r="54" fill="#fff4df" stroke="#e4c588" stroke-width="4"/>
+  <path d="M102 212c40-54 100-82 178-82 52 0 92 13 120 40" fill="none" stroke="#c86b38" stroke-width="12" stroke-linecap="round"/>
+  <path d="M93 213h74M368 171h74" stroke="#c86b38" stroke-width="12" stroke-linecap="round"/>
+  <circle cx="262" cy="130" r="18" fill="#0f8b8d"/>
+  <circle cx="400" cy="170" r="18" fill="#0f8b8d"/>
+  <path d="M246 130h-70M418 170h68" stroke="#0f8b8d" stroke-width="8" stroke-linecap="round"/>
+</svg>
